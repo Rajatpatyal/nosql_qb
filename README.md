@@ -48,9 +48,8 @@ The evaluator follows the masterclass structure, including:
 
 ## How to use
 
-1.  Download
-    `NoSQL_Database_Masterclass_1500_QuestionBank_Evaluator.html`.
-2.  Open the HTML file in a modern web browser (Chrome, Firefox, Edge,
+1.
+2.  Open  link in a modern web browser (Chrome, Firefox, Edge,
     or Safari).
 3.  Select a chapter or search for a topic.
 4.  Answer the questions and review the feedback.
